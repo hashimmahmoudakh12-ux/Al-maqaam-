@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0B3D2E;
+  color: #F8F3E7;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(212,175,55,0.08), transparent 70%);
+  z-index: -1;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: rgba(0,0,0,0.25);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #D4AF37;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #F8F3E7;
+  margin-left: 30px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: #D4AF37;
+}
+
+.section {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.8rem;
+  color: #D4AF37;
+  margin-bottom: 40px;
+}
+
+.calendar {
+  display: inline-block;
+  background: rgba(255,255,255,0.05);
+  border: 2px solid #D4AF37;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.calendar table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.calendar th, .calendar td {
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #D4AF37;
+  cursor: pointer;
+}
+
+.calendar th {
+  color: #D4AF37;
+  font-weight: 500;
+}
+
+.calendar td {
+  transition: background 0.3s;
+}
+
+.calendar td.available {
+  background: #0B3D2E;
+  color: #F8F3E7;
+}
+
+.calendar td.available:hover {
+  background: #D4AF37;
+  color: #0B3D2E;
+}
+
+.calendar td.unavailable {
+  background: #8B0000;
+  color: #F8F3E7;
+  cursor: not-allowed;
+}
+
+.calendar td.selected {
+  background: #F8F3E7;
+  color: #0B3D2E;
+  font-weight: bold;
+}
+
+.form {
+  margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form input, .form textarea, .form select {
+  width: 300px;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.form button {
+  padding: 15px 30px;
+  background: #D4AF37;
+  color: #0B3D2E;
+  border: none;
+  border-radius: 40px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.form button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(212,175,55,0.5);
+}
+
+.selected-date {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+footer {
+  padding: 40px;
+  text-align: center;
+  background: #06271d;
+}
+
+footer a {
+  color: #D4AF37;
+  text-decoration: none;
+}
